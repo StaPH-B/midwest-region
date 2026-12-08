@@ -32,5 +32,5 @@ Tuesday, December 8th | 2-3:30pm ET
 ## 2026 Call Schedule
 - *Q1* | *02/03/26* | *[Agenda](https://github.com/StaPH-B/midwest-region/blob/main/images/Feb2026_Agenda.pdf)* | *Completed*
 - *Q2* | *06/09/26* | *[Agenda](https://github.com/StaPH-B/midwest-region/blob/main/images/AGENDA_Jun2026_MQC.pdf)* | *Completed*
-- Q3 | 09/08/26 | [Agenda](https://github.com/StaPH-B/midwest-region/blob/main/images/Agenda_SEP26_Midwest-AMD-QCall.pdf) | *Completed* 
-- Q4 | 12/08/26 | TBD | Scheduled
+- Q3 | 09/08/26 | *[Agenda](https://github.com/StaPH-B/midwest-region/blob/main/images/Agenda_SEP26_Midwest-AMD-QCall.pdf)* | *Completed* 
+- Q4 | 12/08/26 | [Agenda](https://github.com/StaPH-B/midwest-region/blob/main/images/Agenda_DEC26_Midwest-AMD-QCall.pdf) | Scheduled
