@@ -78,7 +78,7 @@ Dr. Madison Walton-Franklin serves as the Genomic Epidemiology Training Lead wit
 {:.mt-lg-0}
 
 ### [Midwest AMD Quarterly Call](https://staphb.org/midwest-region/events/AMD-Midwest-Quarterly-Call.html)
-December 8, 2026 | Virtual
+March 9, 2027 | Virtual
 
 </div>
 </div>
